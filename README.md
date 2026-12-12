@@ -12,7 +12,7 @@ Mostly Node.js, React/Next.js and ClickHouse, plus a bit of Python, PHP and Rust
 | [sitegoose-tracker](https://github.com/StevieC87/sitegoose-tracker) | The SiteGoose browser tracker: source and every released version |
 | [Sitegoose-Packages](https://github.com/StevieC87/Sitegoose-Packages) | Server packages for Node, PHP and Python, the WordPress plugin and the server agent |
 | [React-Date-Picker](https://github.com/StevieC87/React-Date-Picker) | A React date picker: single, multiple and range, week starting Monday or Sunday, no dependencies |
-| [react-code-verification](https://github.com/StevieC87/react-code-verification) | A 6-digit email code input for React |
+| [react-code-verification](https://github.com/StevieC87/react-code-verification) | A 6-digit email or SMS code input for React, on npm as [react-code-boxes](https://www.npmjs.com/package/react-code-boxes) |
 
 #### Built with
 
