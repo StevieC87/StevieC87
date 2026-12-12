@@ -13,7 +13,6 @@ Mostly Node.js, React/Next.js and ClickHouse, plus a bit of Python, PHP and Rust
 | [Sitegoose-Packages](https://github.com/StevieC87/Sitegoose-Packages) | Server packages for Node, PHP and Python, the WordPress plugin and the server agent |
 | [React-Date-Picker](https://github.com/StevieC87/React-Date-Picker) | A React date picker: single, multiple and range, week starting Monday or Sunday, no dependencies |
 | [react-code-verification](https://github.com/StevieC87/react-code-verification) | A 6-digit email code input for React |
-| [startup-programs-2026-2027](https://github.com/StevieC87/startup-programs-2026-2027) | Startup programs, credits, grants and accelerators for 2026-2027 |
 
 #### Built with
 
